@@ -1,6 +1,3 @@
-# 🌤️ SkyPulse — Real-Time Weather Checker
-
-A premium weather app built with React + Vite. Search any city and get live temperature, conditions, wind, humidity, visibility, and pressure — all in a sleek dark UI.
 
 ## Features
 
